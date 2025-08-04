@@ -37,5 +37,5 @@ export default function useFetchdata( fetchfn , dependencies ) {
   } ,[...dependencies])  
   
   
-  return {isLoading , data ,isError , setisError , setisLoading}
+  return {isLoading , data ,isError , setisError, setisLoading}
 }
