@@ -3,14 +3,14 @@ import { useState } from 'react'
 import './App.css'
 import Home from './components/Home/Home'
 import CountryDetails from './components/CountryDetails/CountryDetails'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, createHashRouter, RouterProvider } from 'react-router-dom'
 import Layout from './components/Layout/Layout'
 import ThemeContextProvider from './components/ThemeContextProvider/ThemeContextProvider'
 
 
 function App() {
 
-   let router =  createBrowserRouter([{
+   let router =  createHashRouter([{
     path:"/" , element:<Layout/> , children:[
       {index:true , element:<Home/>} ,
       {path:"countrydetails/:countryName" , element:<CountryDetails/> }
